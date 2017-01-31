@@ -1,4 +1,4 @@
-User Stories for Sprint One of Battleship
+User Stories for Sprint One of Battleship  
 Note: Each story needs to follow INVEST
 * I – Independent
 * N – Negotiable
