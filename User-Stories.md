@@ -14,7 +14,7 @@ Questions that needed to be answered:
 * Should I randomize the placement of the computer's ships?
 * What types of ships do I need and what size and shape are those ships?
 
-Assigned to Sean
+Assigned to **Sean**  
 Associated with Issue Number One
 ***
 
@@ -33,7 +33,7 @@ Questions that needed to be answered:
 * Do I need to do anything to check if the game is over?
 * Will any of the functions I call return anything to me?
 
-Assigned to Lazar
+Assigned to **Lazar**  
 Associated with Issue Number Two
 ***
 
@@ -51,7 +51,7 @@ Questions that needed to be answered:
 * What format is the game object in when I receive it?
 * What format should the game object be in when I am done with it?
 
-Assigned to Jackson
+Assigned to **Jackson**  
 Associated with Issue Number Three
 ***
 
@@ -69,5 +69,5 @@ Questions that needed to be answered:
 * Who is getting my object once I am done?
 * How will I know where the user wants to place a ship?
 
-Assigned to Anya
+Assigned to **Anya**  
 Associated with Issue Number Four
