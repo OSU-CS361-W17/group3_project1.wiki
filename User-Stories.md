@@ -1,0 +1,68 @@
+User Stories for Sprint One of Battleship
+
+Story Number One:
+
+As a user
+I want a game board that is created at the start of play
+so that I can begin to play the game.
+
+Questions that needed to be answered:
+* What format should the game board be in?
+* Where should this board be sent once created?
+* Should I randomize the placement of the computer's ships?
+* What types of ships do I need and what size and shape are those ships?
+
+Assigned to Sean
+Associated with Issue Number One
+
+Story Number Two
+
+As a user
+I want the game board to update biased on my actions in the game
+so that I can understand how I am doing in the game.
+
+Questions that needed to be answered:
+* How will requests be sent from the view?
+* What do I need to do to update the view?
+* What functions will I need to call?
+* What format/order do those functions need their information in?
+* Do I need to do anything to check if the game is over?
+* Will any of the functions I call return anything to me?
+
+Assigned to Lazar
+Associated with Issue Number Two
+
+
+Story Number Three
+
+As a user
+I want to be able to fire at ships on the other board (and see feedback from that fire)
+so that I can try to sink all of their ships and win.
+
+Questions that needed to be answered:
+* How do I know where the user has "shot at"?
+* How do I determine a hit versus a miss?
+* How do I prevent repeat fires?
+* How do I check for a win?
+* What format is the game object in when I receive it?
+* What format should the game object be in when I am done with it?
+
+Assigned to Jackson
+Associated with Issue Number Three
+
+Story Number Four
+
+As a user
+I want to be able to place ships on the board at the beginning of the game
+so that I can make strategic decisions about where my ships are.
+
+Questions that needed to be answered:
+* What is the format of the game board object I am receiving?
+* What format should that object be in once I am done with it?
+* Will I be placing one ship at a time or will I place all the ships at once?
+* How will I know what ship I am placing?
+* Who is getting my object once I am done?
+* How will I know where the user wants to place a ship?
+
+Assigned to Anya
+Associated with Issue Number Four
