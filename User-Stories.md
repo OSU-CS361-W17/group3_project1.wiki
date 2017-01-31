@@ -6,6 +6,7 @@ Note: Each story needs to follow INVEST
 * E – Estimable
 * S – Small
 * T – Testable
+
 ***
 
 
