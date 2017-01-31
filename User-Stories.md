@@ -16,6 +16,8 @@ Questions that needed to be answered:
 
 Assigned to Sean
 Associated with Issue Number One
+***
+
 
 Story Number Two
 
@@ -33,7 +35,7 @@ Questions that needed to be answered:
 
 Assigned to Lazar
 Associated with Issue Number Two
-
+***
 
 Story Number Three
 
@@ -51,6 +53,7 @@ Questions that needed to be answered:
 
 Assigned to Jackson
 Associated with Issue Number Three
+***
 
 Story Number Four
 
