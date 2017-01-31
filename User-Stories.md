@@ -4,9 +4,9 @@ User Stories for Sprint One of Battleship
 
 Story Number One:
 
-**As a** user
-**I want a** game board that is created at the start of play
-**so that** I can begin to play the game.
+**As a**  user
+**I want a**  game board that is created at the start of play
+**so that**  I can begin to play the game.
 
 Questions that needed to be answered:
 * What format should the game board be in?
@@ -21,9 +21,9 @@ Associated with Issue Number One
 
 Story Number Two
 
-**As a** user
-**I want** the game board to update biased on my actions in the game
-**so that** I can understand how I am doing in the game.
+**As a**  user
+**I want**  the game board to update biased on my actions in the game
+**so that**  I can understand how I am doing in the game.
 
 Questions that needed to be answered:
 * How will requests be sent from the view?
@@ -39,9 +39,9 @@ Associated with Issue Number Two
 
 Story Number Three
 
-**As a** user
-**I want** to be able to fire at ships on the other board (and see feedback from that fire)
-**so that** I can try to sink all of their ships and win.
+**As a**  user
+**I want**  to be able to fire at ships on the other board (and see feedback from that fire)
+**so that**  I can try to sink all of their ships and win.
 
 Questions that needed to be answered:
 * How do I know where the user has "shot at"?
@@ -57,9 +57,9 @@ Associated with Issue Number Three
 
 Story Number Four
 
-**As a** user
-**I want** to be able to place ships on the board at the beginning of the game
-**so that** I can make strategic decisions about where my ships are.
+**As a**  user
+**I want**  to be able to place ships on the board at the beginning of the game
+**so that**  I can make strategic decisions about where my ships are.
 
 Questions that needed to be answered:
 * What is the format of the game board object I am receiving?
