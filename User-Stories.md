@@ -46,7 +46,7 @@ Questions that needed to be answered:
 * Will I need to return anything to the functions that call me?
 
 Confirmation: (Tests to know when the User Story is completed)  
-I will know when this story is complete when I can correctly take a json object and turn it into a java object
+I will know when this story is complete when I can correctly take a json object and turn it into a java object.
 
 Assigned to **Lazar**  
 Associated with Issue Number Two
