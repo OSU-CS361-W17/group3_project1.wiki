@@ -11,16 +11,20 @@ Note: Each story needs to follow INVEST
 
 
 Story Number One:
-
+Card:(“As a [user], I want [function], so that [value]”)  
 **As a**  user
 **I want a**  game board that is created at the start of play
-**so that**  I can begin to play the game.
+**so that**  I can begin to play the game.  
 
+Conversation: (Details that clarify the user story)    
 Questions that needed to be answered:
 * What format should the game board be in?
 * Where should this board be sent once created?
 * Should I randomize the placement of the computer's ships?
 * What types of ships do I need and what size and shape are those ships?
+
+Confirmation: (Tests to know when the User Story is completed)  
+If the game is opened and there is a game board that can be worked on, this will be complete.
 
 Assigned to **Sean**  
 Associated with Issue Number One
@@ -75,7 +79,10 @@ Questions that needed to be answered:
 * Will I be placing one ship at a time or will I place all the ships at once?
 * How will I know what ship I am placing?
 * Who is getting my object once I am done?
-* How will I know where the user wants to place a ship?
+* How will I know where the user wants to place a ship?  
+
+Confirmation: (Tests to know when the User Story is completed)  
+I will know this user story is complete when I can place a ship on the board.
 
 Assigned to **Anya**  
 Associated with Issue Number Four
