@@ -40,10 +40,10 @@ Story Number Two
 Questions that needed to be answered:
 * How will requests be sent from the view?
 * What do I need to do to update the view?
-* What functions will I need to call?
-* What format/order do those functions need their information in?
+* What functions will need to call me?
+* What format/order do those functions send their information in?
 * Do I need to do anything to check if the game is over?
-* Will any of the functions I call return anything to me?
+* Will I need to return anything to the functions that call me?
 
 Confirmation: (Tests to know when the User Story is completed)
 I will know when this story is complete when I can correctly take a json object and turn it into a java object
