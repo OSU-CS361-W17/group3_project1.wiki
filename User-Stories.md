@@ -45,6 +45,9 @@ Questions that needed to be answered:
 * Do I need to do anything to check if the game is over?
 * Will any of the functions I call return anything to me?
 
+Confirmation: (Tests to know when the User Story is completed)
+I will know when this story is complete when I can correctly take a json object and turn it into a java object
+
 Assigned to **Lazar**  
 Associated with Issue Number Two
 ***
